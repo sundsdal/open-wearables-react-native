@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Health Sync",
+    "slug": "open-wearables-example",
+    "version": "1.0.0",
+    "scheme": "openwearables",
+    "ios": {
+      "bundleIdentifier": "io.openwearables.example",
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "io.openwearables.example"
+    },
+    "plugins": [
+      "../app.plugin.js"
+    ]
+  }
+}

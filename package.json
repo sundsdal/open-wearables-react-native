@@ -1,0 +1,72 @@
+{
+  "name": "open-wearables-react-native",
+  "version": "0.1.0",
+  "description": "React Native SDK for background health data synchronization to Open Wearables platform",
+  "main": "lib/commonjs/OpenWearablesHealthSdk.js",
+  "module": "lib/module/OpenWearablesHealthSdk.js",
+  "types": "lib/typescript/OpenWearablesHealthSdk.d.ts",
+  "react-native": "src/OpenWearablesHealthSdk.ts",
+  "source": "src/OpenWearablesHealthSdk.ts",
+  "files": [
+    "src",
+    "lib",
+    "ios",
+    "app.plugin.js",
+    "open-wearables-react-native.podspec",
+    "!**/__tests__",
+    "!**/__fixtures__",
+    "!**/__mocks__",
+    "!example"
+  ],
+  "scripts": {
+    "build": "bob build",
+    "typescript": "tsc --noEmit",
+    "prepare": "bob build"
+  },
+  "keywords": [
+    "react-native",
+    "ios",
+    "healthkit",
+    "wearables",
+    "health-data"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openwearables/react-native-sdk.git"
+  },
+  "author": "Open Wearables <hello@openwearables.io>",
+  "license": "MIT",
+  "homepage": "https://openwearables.io",
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  },
+  "devDependencies": {
+    "@expo/config-plugins": "^9.1.7",
+    "@types/react": "^18.0.0",
+    "@types/react-native": "^0.72.0",
+    "react": "^18.2.0",
+    "react-native": "^0.73.0",
+    "react-native-builder-bob": "^0.23.0",
+    "typescript": "^5.0.0"
+  },
+  "codegenConfig": {
+    "name": "OpenWearablesReactNativeSpec",
+    "type": "modules",
+    "jsSrcsDir": "src"
+  },
+  "react-native-builder-bob": {
+    "source": "src",
+    "output": "lib",
+    "targets": [
+      "commonjs",
+      "module",
+      [
+        "typescript",
+        {
+          "project": "tsconfig.build.json"
+        }
+      ]
+    ]
+  }
+}

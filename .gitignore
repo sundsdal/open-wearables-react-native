@@ -1,0 +1,17 @@
+node_modules/
+lib/
+*.tgz
+
+# Expo
+.expo/
+
+# CocoaPods
+example/ios/Pods/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
