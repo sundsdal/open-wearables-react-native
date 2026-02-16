@@ -9,7 +9,7 @@ import type {
   Subscription,
   User,
 } from './types';
-import { HealthDataType, SdkEnvironment, SdkStatus } from './types';
+import { type HealthDataType, SdkEnvironment, SdkStatus } from './types';
 import { onLog, onSyncStatusChange } from './events';
 import {
   NotConfiguredError,

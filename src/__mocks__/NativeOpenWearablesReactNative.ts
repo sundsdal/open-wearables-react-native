@@ -1,0 +1,36 @@
+const NativeOpenWearablesReactNative = {
+  configure: jest.fn().mockResolvedValue(undefined),
+  signIn: jest.fn().mockResolvedValue(undefined),
+  signOut: jest.fn().mockResolvedValue(undefined),
+  restoreSession: jest.fn().mockResolvedValue(null),
+  isSessionValid: jest.fn().mockResolvedValue(false),
+  isTokenExpired: jest.fn().mockResolvedValue(false),
+  isSyncActive: jest.fn().mockResolvedValue(false),
+  getStoredCredentials: jest.fn().mockResolvedValue({
+    userId: null,
+    accessToken: null,
+    customSyncUrl: null,
+    isSyncActive: false,
+  }),
+  requestAuthorization: jest.fn().mockResolvedValue('success'),
+  hasAskedForPermission: jest.fn().mockResolvedValue(false),
+  syncNow: jest.fn().mockResolvedValue(undefined),
+  startBackgroundSync: jest.fn().mockResolvedValue(true),
+  stopBackgroundSync: jest.fn().mockResolvedValue(undefined),
+  resetAnchors: jest.fn().mockResolvedValue(undefined),
+  getSyncStatus: jest.fn().mockResolvedValue({
+    hasResumableSession: false,
+    sentCount: 0,
+    completedTypes: 0,
+    isFullExport: false,
+    createdAt: null,
+  }),
+  resumeSync: jest.fn().mockResolvedValue(undefined),
+  clearSyncSession: jest.fn().mockResolvedValue(undefined),
+  openPlatformHealthApp: jest.fn().mockResolvedValue(undefined),
+  sdkVersion: jest.fn().mockResolvedValue('1.0.0'),
+  addListener: jest.fn(),
+  removeListeners: jest.fn(),
+};
+
+export default NativeOpenWearablesReactNative;
